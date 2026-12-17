@@ -14,18 +14,18 @@ Türkçe | [English](README.md)
 
 ## Hakkımda
 
-**Aradığım roller:** QA otomasyon, full-stack ve backend geliştirici.
+**Aradığım roller:** QA otomasyon, güvenlik destek ve eğitim teknolojisi. Backend ve full-stack görüşmesi, aşağıdaki public servislere bakar; okul vaka sayfalarına değil.
 
-Güvenlik eğitimi, web erişilebilirliği ve test otomasyonu için araçlar geliştiren bir **AP Siber Güvenlik ve Bilişim Teknolojileri öğretmeniyim**. Lise ve ortaokul araştırma ekiplerine danışmanlık yapıyorum; verdiğim her ders, öğrencilerin sahiplenip sürdürdüğü bir kodla bitiyor.
+AP Siber Güvenlik ve bilişim öğretmeniyim; araştırma yazılımımı public depolarda yayınlıyorum. TÜBİTAK ve TEKNOFEST belgelerinde öğrenci takımı yazar; bu depolardaki kod bana aittir. Yalnızca site, ekran görüntüsü veya PDF sunan bir depoda firmware veya mobil kaynak yoktur.
 
-- **Odak:** oltalama tespiti (NLP + dilsel analiz) · erişilebilirlik (WCAG 2.1) · test otomasyonu (Selenium POM + pytest) · full stack (PHP, Python, JavaScript, FastAPI)
+- **Odak:** oltalama tespiti · erişilebilirlik · test otomasyonu (Selenium POM + pytest) · public çalıştırabildiğim Python ve JavaScript servisleri
 - **Geçmiş:** Türkiye'de 11 yıl K-12 öğretmenliği · College Board AP Cybersecurity Educator · Google Gemini Certified Educator · Microsoft Innovative Educator
 
 ---
 
 ## Projeler
 
-Danışmanlığını yaptığım öğrenci projeleri ve kendi QA çalışmalarım.
+Sürdürdüğüm araştırma yazılımı ve QA örnekleri. Her depo ne içerdiğini açıkça yazar.
 
 | Proje | Nedir | Teknoloji | Sonuç | Bağlantılar |
 |---------|-----------|------|--------|-------|
@@ -39,7 +39,7 @@ Danışmanlığını yaptığım öğrenci projeleri ve kendi QA çalışmaları
 
 ### Okullar için geliştirdiğim sistemler
 
-Günlük kodumun çoğu PHP ve özel depolarda duruyor. Her sistemin kısa bir proje sayfası var; kaynak kod özel, istenirse paylaşabilirim.
+Bunlar okullar için yazdığım sistemlerin vaka sayfaları. PHP kaynakları okul verisi içerdiği için kapalı duruyor. Vaka sayfası kod incelemesi değildir.
 
 | Sistem | Teknoloji | Ne yapar |
 |--------|-------|--------------|

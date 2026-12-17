@@ -14,18 +14,18 @@ English | [Türkçe](README.tr.md)
 
 ## About me
 
-**Open to:** QA automation, full-stack and backend developer roles.
+**Open to:** QA automation, security-support and edtech roles. Backend and full-stack interviews need the public services below, not the school case studies.
 
-**AP Cybersecurity and ICT teacher** building tools for security education, web accessibility and test automation. I mentor high school and middle school research teams, and every course I teach ends with code the students own and maintain.
+I teach AP Cybersecurity and ICT and I build the research software in my public repositories. TÜBİTAK and TEKNOFEST certificates name a student team; the code in these repos is mine. A repo that only ships a site, screenshots or PDFs does not include firmware or mobile source.
 
-- **Focus:** phishing detection (NLP + linguistic analysis) · accessibility (WCAG 2.1) · test automation (Selenium POM + pytest) · full stack (PHP, Python, JavaScript, FastAPI)
+- **Focus:** phishing detection · accessibility · test automation (Selenium POM + pytest) · Python and JavaScript services I can run in public
 - **Background:** 11 years teaching K-12 in Turkey · College Board AP Cybersecurity Educator · Google Gemini Certified Educator · Microsoft Innovative Educator
 
 ---
 
 ## Projects
 
-Student projects I advised, plus my own QA work.
+Research software and QA samples I maintain. Each repo states what is included.
 
 | Project | What it is | Tech | Result | Links |
 |---------|-----------|------|--------|-------|
@@ -39,7 +39,7 @@ Student projects I advised, plus my own QA work.
 
 ### Systems I built for schools
 
-Most of my day-to-day code is PHP and lives in private repos. Each system links to a short case study; the source is private and available on request.
+These are case studies of school systems I built. The PHP source stays private because it contains school data. A case study is not a code review.
 
 | System | Stack | What it does |
 |--------|-------|--------------|
