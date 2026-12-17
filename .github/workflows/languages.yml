@@ -24,7 +24,7 @@ jobs:
           python-version: "3.12"
       - name: Build languages.svg
         env:
-          STATS_TOKEN: ${{ secrets.STATS_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python .github/scripts/languages.py
       - name: Commit if changed
         run: |

@@ -65,73 +65,24 @@ Bunlar okullar için yazdığım sistemlerin vaka sayfaları. PHP kaynakları ok
 
 ---
 
-## Sertifikalar (33)
+## Sertifikalar
 
-<details>
-<summary>33 sertifikanın tümünü göster</summary>
-
-
-### Yazılım Testi ve QA (3)
-| Sertifika | Veren kurum | Tarih |
-|---------------|--------|------|
-| Insider & Testinium Tech Hub QA Tester Bootcamp | Insider One | Mar 2025 |
-| Test Automation Path | Patika.dev | Mar 2025 |
-| Introduction to Software Testing | BTK Academy | Şub 2025 |
-
-### Yazılım, Veri Bilimi ve Yapay Zekâ (13)
-| Sertifika | Veren kurum | Tarih |
-|---------------|--------|------|
-| Applied Machine Learning | Turkcell Future Builders | Haz 2026 |
-| Version Control: Git and GitHub | BTK Academy | Mar 2026 |
-| Introduction to Generative AI | BTK Academy | Kas 2025 |
-| AI Ethics | BTK Academy | Kas 2025 |
-| AI Summer Camp 2025 | Miuul | Eyl 2025 |
-| Python Programming 201 | Turkcell Future Builders | Haz 2025 |
-| Python Programming 101 | Turkcell Future Builders | Haz 2025 |
-| Data Engineering Essentials Boostcamp | Istanbul Data Science Academy | Oca 2025 |
-| Python Programming for Data Science | Miuul | Oca 2025 |
-| Introduction to Data Science and AI | Turkcell | Ara 2024 |
-| Data Science and AI Engineering Mini Boot Camp | Miuul | Ara 2024 |
-| Data Analyst V2 Boostcamp | Istanbul Data Science Academy | Şub 2024 |
-| AI Fundamentals | Istanbul Data Science Academy | Kas 2023 |
-
-### Siber Güvenlik ve BT (3)
 | Sertifika | Veren kurum | Tarih | Doğrulama |
 |---------------|--------|------|-----------|
 | **Advanced Placement® (AP) Cybersecurity Educator** | The College Board | Ağu 2026 | [🏅 Doğrula](https://apcentral.collegeboard.org/courses/ap-cybersecurity/credential) |
-| Cryptography Fundamentals | BTK Academy | Mar 2026 | |
+| Insider & Testinium Tech Hub QA Tester Bootcamp | Insider One | Mar 2025 | |
+| Test Automation Path | Patika.dev | Mar 2025 | |
 | IT Essentials: PC Hardware and Software | Cisco | Mar 2015 | [🏅 Credly rozeti](https://www.credly.com/org/cisco/badge/it-essentials) |
-
-### Eğitim ve Eğitim Teknolojileri (13)
-| Sertifika | Veren kurum | Tarih | Doğrulama |
-|---------------|--------|------|-----------|
-| Nonviolent Communication and Feedback | TeacherX | Oca 2026 | |
-| Skills Education in the National Education Model | TeacherX | Oca 2026 | |
-| Education Factory Settings | TeacherX | Oca 2026 | |
-| Teacher Training | TeacherX | Oca 2026 | |
-| Life Skills | TeacherX | Oca 2026 | |
-| Teacher Wellness & Well-being | TeacherX | Eki 2025 | |
-| Data-Driven Classroom Management | TeacherX | Eki 2025 | |
 | **Gemini Certified Educator** | Google | Kas 2025 (Kasım 2028'e kadar geçerli) | [🏅 Rozeti doğrula](https://edu.google.accredible.com/9ebeec57-aa0e-403e-b2ad-ab3cd9beed3a) |
-| IT Garage Professional Development | IT Garage | Eyl 2025 | |
-| Apple Teacher | Apple | Ara 2020 | |
-| Minecraft Education Edition | BGTS | Haz 2020 | |
-| Enneagram: Nine Types Model | Mizmer | Eki 2019 | |
-| Microsoft Innovative Educator | Microsoft | Eyl 2018 | [🏅 Credly rozeti](https://www.credly.com/org/microsoft-elevate/badge/microsoft-innovative-educator-expert-2025-2026) |
 
-### Başarı Belgeleri (1)
-| Sertifika | Veren kurum | Tarih |
-|---------------|--------|------|
-| 2024 TEKNOFEST Achievement Certificate | TEKNOFEST | Eki 2024 |
-
-</details>
+Diğerleri [LinkedIn](https://www.linkedin.com/in/oguzhanblr) profilinde.
 
 ---
 
 ## GitHub etkinliği
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/oguzhanbilir/oguzhanbilir/main/generated/languages.svg" alt="Özel depolar dahil tüm depolarımda en çok kullandığım diller" width="480" />
+  <img src="https://raw.githubusercontent.com/oguzhanbilir/oguzhanbilir/main/generated/languages.svg" alt="Herkese açık depolarımda en çok kullandığım diller" width="480" />
 </p>
 
 <img width="100%" src="https://raw.githubusercontent.com/oguzhanbilir/oguzhanbilir/output/snake-dark.svg" alt="contribution snake" />
@@ -141,6 +92,8 @@ Bunlar okullar için yazdığım sistemlerin vaka sayfaları. PHP kaynakları ok
 ## Yazılar
 
 Medium'da yazılım testi, web temelleri, yapay zekâ ve öğretmenlik üzerine yazıyorum.
+
+Zamanlanmış boş commit işi kaldırıldı; liste elle güncellenir.
 
 - [TÜBİTAK 2204-A Projesi Nedir?](https://medium.com/@oguzhan.bilir/t%C3%BCbi%CC%87tak-2204-a-projesi-nedir-j-124022fafde9?source=rss-42da741564d4------2)
 - [HTTP Durum Kodları: Tanım, Senaryolar ve Çözüm Önerileri](https://medium.com/@oguzhan.bilir/http-durum-kodlar%C4%B1-tan%C4%B1m-senaryolar-ve-%C3%A7%C3%B6z%C3%BCm-%C3%B6nerileri-11a8f1ff2d42?source=rss-42da741564d4------2)

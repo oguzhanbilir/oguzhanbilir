@@ -65,73 +65,24 @@ These are case studies of school systems I built. The PHP source stays private b
 
 ---
 
-## Certifications (33)
+## Certifications
 
-<details>
-<summary>Show all 33 certifications</summary>
-
-
-### Software Testing & QA (3)
-| Certification | Issuer | Date |
-|---------------|--------|------|
-| Insider & Testinium Tech Hub QA Tester Bootcamp | Insider One | Mar 2025 |
-| Test Automation Path | Patika.dev | Mar 2025 |
-| Introduction to Software Testing | BTK Academy | Feb 2025 |
-
-### Software, Data Science & AI (13)
-| Certification | Issuer | Date |
-|---------------|--------|------|
-| Applied Machine Learning | Turkcell Future Builders | Jun 2026 |
-| Version Control: Git and GitHub | BTK Academy | Mar 2026 |
-| Introduction to Generative AI | BTK Academy | Nov 2025 |
-| AI Ethics | BTK Academy | Nov 2025 |
-| AI Summer Camp 2025 | Miuul | Sep 2025 |
-| Python Programming 201 | Turkcell Future Builders | Jun 2025 |
-| Python Programming 101 | Turkcell Future Builders | Jun 2025 |
-| Data Engineering Essentials Boostcamp | Istanbul Data Science Academy | Jan 2025 |
-| Python Programming for Data Science | Miuul | Jan 2025 |
-| Introduction to Data Science and AI | Turkcell | Dec 2024 |
-| Data Science and AI Engineering Mini Boot Camp | Miuul | Dec 2024 |
-| Data Analyst V2 Boostcamp | Istanbul Data Science Academy | Feb 2024 |
-| AI Fundamentals | Istanbul Data Science Academy | Nov 2023 |
-
-### Cybersecurity & IT (3)
 | Certification | Issuer | Date | Credential |
 |---------------|--------|------|-----------|
 | **Advanced Placement® (AP) Cybersecurity Educator** | The College Board | Aug 2026 | [🏅 Verify](https://apcentral.collegeboard.org/courses/ap-cybersecurity/credential) |
-| Cryptography Fundamentals | BTK Academy | Mar 2026 | |
+| Insider & Testinium Tech Hub QA Tester Bootcamp | Insider One | Mar 2025 | |
+| Test Automation Path | Patika.dev | Mar 2025 | |
 | IT Essentials: PC Hardware and Software | Cisco | Mar 2015 | [🏅 Credly Badge](https://www.credly.com/org/cisco/badge/it-essentials) |
-
-### Education & Educational Technology (13)
-| Certification | Issuer | Date | Credential |
-|---------------|--------|------|-----------|
-| Nonviolent Communication and Feedback | TeacherX | Jan 2026 | |
-| Skills Education in the National Education Model | TeacherX | Jan 2026 | |
-| Education Factory Settings | TeacherX | Jan 2026 | |
-| Teacher Training | TeacherX | Jan 2026 | |
-| Life Skills | TeacherX | Jan 2026 | |
-| Teacher Wellness & Well-being | TeacherX | Oct 2025 | |
-| Data-Driven Classroom Management | TeacherX | Oct 2025 | |
 | **Gemini Certified Educator** | Google | Nov 2025 (valid until Nov 2028) | [🏅 Verify Badge](https://edu.google.accredible.com/9ebeec57-aa0e-403e-b2ad-ab3cd9beed3a) |
-| IT Garage Professional Development | IT Garage | Sep 2025 | |
-| Apple Teacher | Apple | Dec 2020 | |
-| Minecraft Education Edition | BGTS | Jun 2020 | |
-| Enneagram: Nine Types Model | Mizmer | Oct 2019 | |
-| Microsoft Innovative Educator | Microsoft | Sep 2018 | [🏅 Credly Badge](https://www.credly.com/org/microsoft-elevate/badge/microsoft-innovative-educator-expert-2025-2026) |
 
-### Achievement Certificates (1)
-| Certification | Issuer | Date |
-|---------------|--------|------|
-| 2024 TEKNOFEST Achievement Certificate | TEKNOFEST | Oct 2024 |
-
-</details>
+The rest are on [LinkedIn](https://www.linkedin.com/in/oguzhanblr).
 
 ---
 
 ## GitHub activity
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/oguzhanbilir/oguzhanbilir/main/generated/languages.svg" alt="Most used languages across all my repositories, including private ones" width="480" />
+  <img src="https://raw.githubusercontent.com/oguzhanbilir/oguzhanbilir/main/generated/languages.svg" alt="Most used languages across my public repositories" width="480" />
 </p>
 
 <img width="100%" src="https://raw.githubusercontent.com/oguzhanbilir/oguzhanbilir/output/snake-dark.svg" alt="contribution snake" />
@@ -141,6 +92,8 @@ These are case studies of school systems I built. The PHP source stays private b
 ## Writing
 
 I write about software testing, web fundamentals, AI, and teaching on Medium.
+
+The scheduled empty-commit job was removed; the list is updated by hand.
 
 <!-- BLOG-POST-LIST:START -->
 - [TÜBİTAK 2204-A Projesi Nedir?](https://medium.com/@oguzhan.bilir/t%C3%BCbi%CC%87tak-2204-a-projesi-nedir-j-124022fafde9?source=rss-42da741564d4------2)

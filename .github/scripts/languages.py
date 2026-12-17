@@ -1,6 +1,6 @@
-"""Build generated/languages.svg from language bytes across all owned repos.
+"""Build generated/languages.svg from language bytes on public repos.
 Only language totals are written; repo names never leave this script."""
-import json, os, sys, urllib.request
+import json, os, sys, urllib.error, urllib.request
 from html import escape
 
 API = "https://api.github.com"
@@ -17,35 +17,51 @@ COLORS = {  # GitHub linguist colors
 
 
 def collect():
-    token = os.environ.get("STATS_TOKEN", "").strip()
-    if not token:
-        sys.exit("STATS_TOKEN is empty: add it under Settings > Secrets and variables > Actions > Repository secrets")
+    """Count language bytes on public repos only. A token is optional."""
+    token = os.environ.get("GITHUB_TOKEN", "").strip()
 
     def get(url):
-        req = urllib.request.Request(url, headers={"Authorization": f"Bearer {token}",
-                                                   "Accept": "application/vnd.github+json"})
-        with urllib.request.urlopen(req) as r:
-            return json.load(r)
+        def request(with_auth):
+            headers = {
+                "Accept": "application/vnd.github+json",
+                "User-Agent": "oguzhanbilir-languages",
+            }
+            if with_auth and token:
+                headers["Authorization"] = f"Bearer {token}"
+            req = urllib.request.Request(url, headers=headers)
+            with urllib.request.urlopen(req) as response:
+                return json.load(response)
+
+        try:
+            return request(bool(token))
+        except urllib.error.HTTPError as exc:
+            exc.close()
+            if exc.code == 401 and token:
+                return request(False)
+            raise
 
     repos, page = [], 1
     while True:
-        batch = get(f"{API}/user/repos?affiliation=owner&visibility=all&per_page=100&page={page}")
+        batch = get(f"{API}/users/oguzhanbilir/repos?type=owner&per_page=100&page={page}")
+        if not isinstance(batch, list):
+            sys.exit(f"Unexpected public repo list: {batch}")
         repos += batch
         if len(batch) < 100:
             break
         page += 1
-    totals, private = {}, 0
-    for r in repos:
-        if r["fork"] or r["archived"]:
+    totals = {}
+    counted = 0
+    for repo in repos:
+        if repo.get("fork") or repo.get("archived") or repo.get("private"):
             continue
-        private += r["private"]
-        for lang, n in get(r["languages_url"]).items():
+        counted += 1
+        for lang, n in get(repo["languages_url"]).items():
             if lang not in SKIP:
                 lang = ALIAS.get(lang, lang)
                 totals[lang] = totals.get(lang, 0) + n
-    print(f"repos counted: {len(repos)} (private: {private})")
-    if private == 0:
-        sys.exit("STATS_TOKEN sees no private repos; give it access to all repositories")
+    print(f"public repos counted: {counted}")
+    if not totals:
+        sys.exit("No public language bytes found")
     return totals
 
 
